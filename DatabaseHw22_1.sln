@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DatabaseHw22_1", "DatabaseHw22_1\DatabaseHw22_1.vcxproj", "{47092DC1-B4E1-4465-927A-7691359AB005}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Debug|x64.ActiveCfg = Debug|x64
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Debug|x64.Build.0 = Debug|x64
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Debug|x86.ActiveCfg = Debug|Win32
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Debug|x86.Build.0 = Debug|Win32
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Release|x64.ActiveCfg = Release|x64
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Release|x64.Build.0 = Release|x64
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Release|x86.ActiveCfg = Release|Win32
+		{47092DC1-B4E1-4465-927A-7691359AB005}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14ED917C-19EA-45E8-9327-B55038572D4B}
+	EndGlobalSection
+EndGlobal
